@@ -1,0 +1,18 @@
+{
+  "samServer": {
+    "baseUrl": "http://localhost:9900",
+    "apiVersion": "v2"
+  },
+  "chatbot": {
+    "agentName": "OrchestratorAgent",
+    "pollIntervalMs": 1000,
+    "maxPollAttempts": 60
+  },
+  "server": {
+    "port": 3000,
+    "host": "localhost"
+  },
+  "auth": {
+    "bearerToken": ""
+  }
+}
